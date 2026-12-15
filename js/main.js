@@ -4,7 +4,7 @@ import { getStyle } from './style-rules.js';
 import { loadDivvyStations } from './divvyLayer.js';
 
 function loadBikeLanes() {
-  fetch('data/2026-11-22-bikemap.json')
+  fetch('data/2026-12-15-bikemap.json')
     .then(response => response.json())
     .then(data => {
       L.geoJSON(data, {
